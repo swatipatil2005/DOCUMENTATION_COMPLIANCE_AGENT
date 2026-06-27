@@ -1,0 +1,32 @@
+{
+  "title": "Documentation Compliance Report",
+  "generated_at": "2026-06-27T12:30:01.561Z",
+  "summary": {
+    "total_components_checked": 44,
+    "components_compliant": 44,
+    "components_flagged": 0,
+    "components_no_guideline": 1,
+    "compliance_percentage": "100.00%",
+    "overall_status": "PASS"
+  },
+  "findings": [],
+  "recommendations": [],
+  "metadata": {
+    "target_url": "/landing",
+    "pages_tested": [
+      "/landing",
+      "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications"
+    ],
+    "component_types_found": [
+      "h1",
+      "p",
+      "label",
+      "input",
+      "button",
+      "a",
+      "h3"
+    ],
+    "report_type": "Automated Compliance Check",
+    "disclaimer": "This is an automated compliance check and should not replace manual QA review."
+  }
+}

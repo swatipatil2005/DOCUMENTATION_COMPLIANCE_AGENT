@@ -1,0 +1,6 @@
+{
+  "target_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/login",
+  "login_email": "admin@gmail.com",
+  "login_password": "password",
+  "guidelines_pdf": "./data/WaiverPro_User_Guidelines.pdf"
+}

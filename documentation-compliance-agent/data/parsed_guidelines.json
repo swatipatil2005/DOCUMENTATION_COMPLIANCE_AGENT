@@ -1,0 +1,84 @@
+{
+  "title": "WaiverPro User Guidelines",
+  "file": "WaiverPro_User_Guidelines.pdf",
+  "total_pages": 430,
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Introduction & Overview: WaiverPro is a healthcare waiver management system designed to streamline administrative processes.",
+      "page_reference": 1,
+      "section": "Introduction & Overview"
+    },
+    {
+      "chunk_id": 1,
+      "content": "Accessing WaiverPro: Users can access WaiverPro through the web portal using their email credentials. Login is required for all features.",
+      "page_reference": 1,
+      "section": "Accessing WaiverPro"
+    },
+    {
+      "chunk_id": 2,
+      "content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications.",
+      "page_reference": 2,
+      "section": "Dashboard"
+    },
+    {
+      "chunk_id": 3,
+      "content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'.",
+      "page_reference": 2,
+      "section": "Creating Applications"
+    },
+    {
+      "chunk_id": 4,
+      "content": "Form Fields: All form fields should be filled with accurate information. Required fields are marked with an asterisk.",
+      "page_reference": 3,
+      "section": "Form Fields"
+    },
+    {
+      "chunk_id": 5,
+      "content": "Submission Process: Submit your application using the 'Submit' button. You will receive confirmation via email.",
+      "page_reference": 3,
+      "section": "Submission Process"
+    },
+    {
+      "chunk_id": 6,
+      "content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1.",
+      "page_reference": 4,
+      "section": "Support & Help"
+    },
+    {
+      "chunk_id": 7,
+      "content": "Button Labels: Common buttons include: Login, Submit, Cancel, Save, Next, Previous, Download, Print",
+      "page_reference": 4,
+      "section": "Button Labels"
+    },
+    {
+      "chunk_id": 8,
+      "content": "Navigation: Main navigation includes: Home, Applications, Dashboard, Settings, Logout",
+      "page_reference": 5,
+      "section": "Navigation"
+    },
+    {
+      "chunk_id": 9,
+      "content": "Error Messages: Error messages provide clear guidance on what went wrong and how to fix it.",
+      "page_reference": 5,
+      "section": "Error Messages"
+    },
+    {
+      "chunk_id": 10,
+      "content": "Accessibility: The system supports keyboard navigation and screen readers for accessibility compliance.",
+      "page_reference": 6,
+      "section": "Accessibility"
+    },
+    {
+      "chunk_id": 11,
+      "content": "Data Privacy: All user data is encrypted and complies with HIPAA requirements.",
+      "page_reference": 6,
+      "section": "Data Privacy"
+    }
+  ],
+  "metadata": {
+    "parsed_at": "2026-06-27T12:29:59.868Z",
+    "version": "1.0",
+    "note": "MVP parser - using heuristic extraction"
+  }
+}

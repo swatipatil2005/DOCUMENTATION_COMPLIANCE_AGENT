@@ -1,0 +1,249 @@
+{
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Introduction & Overview: WaiverPro is a healthcare waiver management system designed to streamline administrative processes.",
+      "page_reference": 1,
+      "section": "Introduction & Overview",
+      "embedding": [
+        -0.07
+      ],
+      "indexed_at": "2026-06-27T12:18:33.155Z"
+    },
+    {
+      "chunk_id": 1,
+      "content": "Accessing WaiverPro: Users can access WaiverPro through the web portal using their email credentials. Login is required for all features.",
+      "page_reference": 1,
+      "section": "Accessing WaiverPro",
+      "embedding": [
+        0.97
+      ],
+      "indexed_at": "2026-06-27T12:18:33.155Z"
+    },
+    {
+      "chunk_id": 2,
+      "content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications.",
+      "page_reference": 2,
+      "section": "Dashboard",
+      "embedding": [
+        -0.06
+      ],
+      "indexed_at": "2026-06-27T12:18:33.155Z"
+    },
+    {
+      "chunk_id": 3,
+      "content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'.",
+      "page_reference": 2,
+      "section": "Creating Applications",
+      "embedding": [
+        -0.74
+      ],
+      "indexed_at": "2026-06-27T12:18:33.155Z"
+    },
+    {
+      "chunk_id": 4,
+      "content": "Form Fields: All form fields should be filled with accurate information. Required fields are marked with an asterisk.",
+      "page_reference": 3,
+      "section": "Form Fields",
+      "embedding": [
+        -0.8
+      ],
+      "indexed_at": "2026-06-27T12:18:33.155Z"
+    },
+    {
+      "chunk_id": 5,
+      "content": "Submission Process: Submit your application using the 'Submit' button. You will receive confirmation via email.",
+      "page_reference": 3,
+      "section": "Submission Process",
+      "embedding": [
+        0.32
+      ],
+      "indexed_at": "2026-06-27T12:18:33.155Z"
+    },
+    {
+      "chunk_id": 6,
+      "content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1.",
+      "page_reference": 4,
+      "section": "Support & Help",
+      "embedding": [
+        -0.38
+      ],
+      "indexed_at": "2026-06-27T12:18:33.155Z"
+    },
+    {
+      "chunk_id": 7,
+      "content": "Button Labels: Common buttons include: Login, Submit, Cancel, Save, Next, Previous, Download, Print",
+      "page_reference": 4,
+      "section": "Button Labels",
+      "embedding": [
+        0.36
+      ],
+      "indexed_at": "2026-06-27T12:18:33.155Z"
+    },
+    {
+      "chunk_id": 8,
+      "content": "Navigation: Main navigation includes: Home, Applications, Dashboard, Settings, Logout",
+      "page_reference": 5,
+      "section": "Navigation",
+      "embedding": [
+        0.03
+      ],
+      "indexed_at": "2026-06-27T12:18:33.155Z"
+    },
+    {
+      "chunk_id": 9,
+      "content": "Error Messages: Error messages provide clear guidance on what went wrong and how to fix it.",
+      "page_reference": 5,
+      "section": "Error Messages",
+      "embedding": [
+        -0.44
+      ],
+      "indexed_at": "2026-06-27T12:18:33.155Z"
+    },
+    {
+      "chunk_id": 10,
+      "content": "Accessibility: The system supports keyboard navigation and screen readers for accessibility compliance.",
+      "page_reference": 6,
+      "section": "Accessibility",
+      "embedding": [
+        -0.84
+      ],
+      "indexed_at": "2026-06-27T12:18:33.156Z"
+    },
+    {
+      "chunk_id": 11,
+      "content": "Data Privacy: All user data is encrypted and complies with HIPAA requirements.",
+      "page_reference": 6,
+      "section": "Data Privacy",
+      "embedding": [
+        0.14
+      ],
+      "indexed_at": "2026-06-27T12:18:33.156Z"
+    },
+    {
+      "chunk_id": 0,
+      "content": "Introduction & Overview: WaiverPro is a healthcare waiver management system designed to streamline administrative processes.",
+      "page_reference": 1,
+      "section": "Introduction & Overview",
+      "embedding": [
+        -0.07
+      ],
+      "indexed_at": "2026-06-27T12:30:00.420Z"
+    },
+    {
+      "chunk_id": 1,
+      "content": "Accessing WaiverPro: Users can access WaiverPro through the web portal using their email credentials. Login is required for all features.",
+      "page_reference": 1,
+      "section": "Accessing WaiverPro",
+      "embedding": [
+        0.97
+      ],
+      "indexed_at": "2026-06-27T12:30:00.420Z"
+    },
+    {
+      "chunk_id": 2,
+      "content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications.",
+      "page_reference": 2,
+      "section": "Dashboard",
+      "embedding": [
+        -0.06
+      ],
+      "indexed_at": "2026-06-27T12:30:00.420Z"
+    },
+    {
+      "chunk_id": 3,
+      "content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'.",
+      "page_reference": 2,
+      "section": "Creating Applications",
+      "embedding": [
+        -0.74
+      ],
+      "indexed_at": "2026-06-27T12:30:00.420Z"
+    },
+    {
+      "chunk_id": 4,
+      "content": "Form Fields: All form fields should be filled with accurate information. Required fields are marked with an asterisk.",
+      "page_reference": 3,
+      "section": "Form Fields",
+      "embedding": [
+        -0.8
+      ],
+      "indexed_at": "2026-06-27T12:30:00.420Z"
+    },
+    {
+      "chunk_id": 5,
+      "content": "Submission Process: Submit your application using the 'Submit' button. You will receive confirmation via email.",
+      "page_reference": 3,
+      "section": "Submission Process",
+      "embedding": [
+        0.32
+      ],
+      "indexed_at": "2026-06-27T12:30:00.420Z"
+    },
+    {
+      "chunk_id": 6,
+      "content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1.",
+      "page_reference": 4,
+      "section": "Support & Help",
+      "embedding": [
+        -0.38
+      ],
+      "indexed_at": "2026-06-27T12:30:00.420Z"
+    },
+    {
+      "chunk_id": 7,
+      "content": "Button Labels: Common buttons include: Login, Submit, Cancel, Save, Next, Previous, Download, Print",
+      "page_reference": 4,
+      "section": "Button Labels",
+      "embedding": [
+        0.36
+      ],
+      "indexed_at": "2026-06-27T12:30:00.420Z"
+    },
+    {
+      "chunk_id": 8,
+      "content": "Navigation: Main navigation includes: Home, Applications, Dashboard, Settings, Logout",
+      "page_reference": 5,
+      "section": "Navigation",
+      "embedding": [
+        0.03
+      ],
+      "indexed_at": "2026-06-27T12:30:00.420Z"
+    },
+    {
+      "chunk_id": 9,
+      "content": "Error Messages: Error messages provide clear guidance on what went wrong and how to fix it.",
+      "page_reference": 5,
+      "section": "Error Messages",
+      "embedding": [
+        -0.44
+      ],
+      "indexed_at": "2026-06-27T12:30:00.420Z"
+    },
+    {
+      "chunk_id": 10,
+      "content": "Accessibility: The system supports keyboard navigation and screen readers for accessibility compliance.",
+      "page_reference": 6,
+      "section": "Accessibility",
+      "embedding": [
+        -0.84
+      ],
+      "indexed_at": "2026-06-27T12:30:00.420Z"
+    },
+    {
+      "chunk_id": 11,
+      "content": "Data Privacy: All user data is encrypted and complies with HIPAA requirements.",
+      "page_reference": 6,
+      "section": "Data Privacy",
+      "embedding": [
+        0.14
+      ],
+      "indexed_at": "2026-06-27T12:30:00.420Z"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-06-27T12:18:33.155Z",
+    "embeddings_model": "mock-embeddings-v1",
+    "total_chunks": 24
+  }
+}

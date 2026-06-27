@@ -1,0 +1,317 @@
+[
+  {
+    "page_url": "/landing",
+    "component_type": "h1",
+    "component_selector": "h1:nth-of-type(1)",
+    "actual_text_content": "Login to your account",
+    "retrieved_at": "2026-06-27T12:29:51.557Z"
+  },
+  {
+    "page_url": "/landing",
+    "component_type": "p",
+    "component_selector": "p:nth-of-type(2)",
+    "actual_text_content": "Enter your email below to login to your account.",
+    "retrieved_at": "2026-06-27T12:29:51.558Z"
+  },
+  {
+    "page_url": "/landing",
+    "component_type": "label",
+    "component_selector": "label:nth-of-type(3)",
+    "actual_text_content": "Email",
+    "retrieved_at": "2026-06-27T12:29:51.558Z"
+  },
+  {
+    "page_url": "/landing",
+    "component_type": "input",
+    "component_selector": "#email",
+    "actual_text_content": "m@example.com",
+    "retrieved_at": "2026-06-27T12:29:51.558Z"
+  },
+  {
+    "page_url": "/landing",
+    "component_type": "label",
+    "component_selector": "label:nth-of-type(5)",
+    "actual_text_content": "Password",
+    "retrieved_at": "2026-06-27T12:29:51.558Z"
+  },
+  {
+    "page_url": "/landing",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(6)",
+    "actual_text_content": "Forgot your password?",
+    "retrieved_at": "2026-06-27T12:29:51.558Z"
+  },
+  {
+    "page_url": "/landing",
+    "component_type": "input",
+    "component_selector": "#password",
+    "actual_text_content": "",
+    "retrieved_at": "2026-06-27T12:29:51.559Z"
+  },
+  {
+    "page_url": "/landing",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(8)",
+    "actual_text_content": "Login",
+    "retrieved_at": "2026-06-27T12:29:51.559Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "#tour-new-application",
+    "actual_text_content": "+ New Application",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "a",
+    "component_selector": "#tour-applications",
+    "actual_text_content": "My Applications",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "a",
+    "component_selector": "#tour-facilities",
+    "actual_text_content": "Facilities",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "a",
+    "component_selector": "#tour-action-items",
+    "actual_text_content": "Action Items",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "a",
+    "component_selector": "a:nth-of-type(5)",
+    "actual_text_content": "User Management",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "a",
+    "component_selector": "#tour-announcements",
+    "actual_text_content": "Announcements",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "a",
+    "component_selector": "#tour-settings",
+    "actual_text_content": "Settings",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "a",
+    "component_selector": "a:nth-of-type(8)",
+    "actual_text_content": "FAQs",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "a",
+    "component_selector": "a:nth-of-type(9)",
+    "actual_text_content": "Tickets",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "a",
+    "component_selector": "a:nth-of-type(10)",
+    "actual_text_content": "Contact",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "#tour-take-a-tour",
+    "actual_text_content": "Take a Tour",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "h1",
+    "component_selector": "h1:nth-of-type(12)",
+    "actual_text_content": "My Applications",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "input",
+    "component_selector": "input:nth-of-type(13)",
+    "actual_text_content": "Search",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "#tour-notifications",
+    "actual_text_content": "12",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(15)",
+    "actual_text_content": "AD",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(16)",
+    "actual_text_content": "All0",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(17)",
+    "actual_text_content": "Patient Needs Waiver (PNW) Request",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(18)",
+    "actual_text_content": "Program Flexibility (PF) Request",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(19)",
+    "actual_text_content": "Workforce Shortage Waiver (WSW) Request",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(20)",
+    "actual_text_content": "All Applications\n0",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(21)",
+    "actual_text_content": "Draft 0",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(22)",
+    "actual_text_content": "Submitted 0",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(23)",
+    "actual_text_content": "Reopen 0",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(24)",
+    "actual_text_content": "In Review 0",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(25)",
+    "actual_text_content": "Rejected 0",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(26)",
+    "actual_text_content": "Approved 0",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(27)",
+    "actual_text_content": "Evaluator Review 0",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(28)",
+    "actual_text_content": "Manager Review 0",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(29)",
+    "actual_text_content": "Revoked 0",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(30)",
+    "actual_text_content": "Expired 0",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(31)",
+    "actual_text_content": "10",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(32)",
+    "actual_text_content": "",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(33)",
+    "actual_text_content": "",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(34)",
+    "actual_text_content": "",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "button",
+    "component_selector": "button:nth-of-type(35)",
+    "actual_text_content": "",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "h3",
+    "component_selector": "h3:nth-of-type(36)",
+    "actual_text_content": "Applications by Type",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  },
+  {
+    "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+    "component_type": "h3",
+    "component_selector": "h3:nth-of-type(37)",
+    "actual_text_content": "Applications Overview",
+    "retrieved_at": "2026-06-27T12:29:58.830Z"
+  }
+]

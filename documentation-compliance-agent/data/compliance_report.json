@@ -1,0 +1,1370 @@
+{
+  "comparisons": [
+    {
+      "component_id": "/landing#h1:nth-of-type(1)",
+      "component_type": "h1",
+      "page_url": "/landing",
+      "component_selector": "h1:nth-of-type(1)",
+      "actual_text_content": "Login to your account",
+      "guideline_references": [
+        {
+          "chunk_id": 7,
+          "section": "Button Labels",
+          "page_reference": 4,
+          "relevant_content": "Button Labels: Common buttons include: Login, Submit, Cancel, Save, Next, Previous, Download, Print..."
+        },
+        {
+          "chunk_id": 7,
+          "section": "Button Labels",
+          "page_reference": 4,
+          "relevant_content": "Button Labels: Common buttons include: Login, Submit, Cancel, Save, Next, Previous, Download, Print..."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:51.557Z"
+    },
+    {
+      "component_id": "/landing#p:nth-of-type(2)",
+      "component_type": "p",
+      "page_url": "/landing",
+      "component_selector": "p:nth-of-type(2)",
+      "actual_text_content": "Enter your email below to login to your account.",
+      "guideline_references": [
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:51.558Z"
+    },
+    {
+      "component_id": "/landing#label:nth-of-type(3)",
+      "component_type": "label",
+      "page_url": "/landing",
+      "component_selector": "label:nth-of-type(3)",
+      "actual_text_content": "Email",
+      "guideline_references": [
+        {
+          "chunk_id": 1,
+          "section": "Accessing WaiverPro",
+          "page_reference": 1,
+          "relevant_content": "Accessing WaiverPro: Users can access WaiverPro through the web portal using their email credentials. Login is required for all features...."
+        },
+        {
+          "chunk_id": 5,
+          "section": "Submission Process",
+          "page_reference": 3,
+          "relevant_content": "Submission Process: Submit your application using the 'Submit' button. You will receive confirmation via email...."
+        },
+        {
+          "chunk_id": 7,
+          "section": "Button Labels",
+          "page_reference": 4,
+          "relevant_content": "Button Labels: Common buttons include: Login, Submit, Cancel, Save, Next, Previous, Download, Print..."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:51.558Z"
+    },
+    {
+      "component_id": "/landing##email",
+      "component_type": "input",
+      "page_url": "/landing",
+      "component_selector": "#email",
+      "actual_text_content": "m@example.com",
+      "guideline_references": [
+        {
+          "chunk_id": 0,
+          "section": "Introduction & Overview",
+          "page_reference": 1,
+          "relevant_content": "Introduction & Overview: WaiverPro is a healthcare waiver management system designed to streamline administrative processes...."
+        },
+        {
+          "chunk_id": 5,
+          "section": "Submission Process",
+          "page_reference": 3,
+          "relevant_content": "Submission Process: Submit your application using the 'Submit' button. You will receive confirmation via email...."
+        },
+        {
+          "chunk_id": 0,
+          "section": "Introduction & Overview",
+          "page_reference": 1,
+          "relevant_content": "Introduction & Overview: WaiverPro is a healthcare waiver management system designed to streamline administrative processes...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:51.558Z"
+    },
+    {
+      "component_id": "/landing#label:nth-of-type(5)",
+      "component_type": "label",
+      "page_url": "/landing",
+      "component_selector": "label:nth-of-type(5)",
+      "actual_text_content": "Password",
+      "guideline_references": [
+        {
+          "chunk_id": 7,
+          "section": "Button Labels",
+          "page_reference": 4,
+          "relevant_content": "Button Labels: Common buttons include: Login, Submit, Cancel, Save, Next, Previous, Download, Print..."
+        },
+        {
+          "chunk_id": 7,
+          "section": "Button Labels",
+          "page_reference": 4,
+          "relevant_content": "Button Labels: Common buttons include: Login, Submit, Cancel, Save, Next, Previous, Download, Print..."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:51.558Z"
+    },
+    {
+      "component_id": "/landing#button:nth-of-type(6)",
+      "component_type": "button",
+      "page_url": "/landing",
+      "component_selector": "button:nth-of-type(6)",
+      "actual_text_content": "Forgot your password?",
+      "guideline_references": [
+        {
+          "chunk_id": 5,
+          "section": "Submission Process",
+          "page_reference": 3,
+          "relevant_content": "Submission Process: Submit your application using the 'Submit' button. You will receive confirmation via email...."
+        },
+        {
+          "chunk_id": 7,
+          "section": "Button Labels",
+          "page_reference": 4,
+          "relevant_content": "Button Labels: Common buttons include: Login, Submit, Cancel, Save, Next, Previous, Download, Print..."
+        },
+        {
+          "chunk_id": 5,
+          "section": "Submission Process",
+          "page_reference": 3,
+          "relevant_content": "Submission Process: Submit your application using the 'Submit' button. You will receive confirmation via email...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:51.558Z"
+    },
+    {
+      "component_id": "/landing#button:nth-of-type(8)",
+      "component_type": "button",
+      "page_url": "/landing",
+      "component_selector": "button:nth-of-type(8)",
+      "actual_text_content": "Login",
+      "guideline_references": [
+        {
+          "chunk_id": 7,
+          "section": "Button Labels",
+          "page_reference": 4,
+          "relevant_content": "Button Labels: Common buttons include: Login, Submit, Cancel, Save, Next, Previous, Download, Print..."
+        },
+        {
+          "chunk_id": 7,
+          "section": "Button Labels",
+          "page_reference": 4,
+          "relevant_content": "Button Labels: Common buttons include: Login, Submit, Cancel, Save, Next, Previous, Download, Print..."
+        },
+        {
+          "chunk_id": 1,
+          "section": "Accessing WaiverPro",
+          "page_reference": 1,
+          "relevant_content": "Accessing WaiverPro: Users can access WaiverPro through the web portal using their email credentials. Login is required for all features...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:51.559Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications##tour-new-application",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "#tour-new-application",
+      "actual_text_content": "+ New Application",
+      "guideline_references": [
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications##tour-applications",
+      "component_type": "a",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "#tour-applications",
+      "actual_text_content": "My Applications",
+      "guideline_references": [
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications##tour-facilities",
+      "component_type": "a",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "#tour-facilities",
+      "actual_text_content": "Facilities",
+      "guideline_references": [
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications##tour-action-items",
+      "component_type": "a",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "#tour-action-items",
+      "actual_text_content": "Action Items",
+      "guideline_references": [
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#a:nth-of-type(5)",
+      "component_type": "a",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "a:nth-of-type(5)",
+      "actual_text_content": "User Management",
+      "guideline_references": [
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications##tour-announcements",
+      "component_type": "a",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "#tour-announcements",
+      "actual_text_content": "Announcements",
+      "guideline_references": [
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications##tour-settings",
+      "component_type": "a",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "#tour-settings",
+      "actual_text_content": "Settings",
+      "guideline_references": [
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#a:nth-of-type(8)",
+      "component_type": "a",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "a:nth-of-type(8)",
+      "actual_text_content": "FAQs",
+      "guideline_references": [
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#a:nth-of-type(9)",
+      "component_type": "a",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "a:nth-of-type(9)",
+      "actual_text_content": "Tickets",
+      "guideline_references": [
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#a:nth-of-type(10)",
+      "component_type": "a",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "a:nth-of-type(10)",
+      "actual_text_content": "Contact",
+      "guideline_references": [
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications##tour-take-a-tour",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "#tour-take-a-tour",
+      "actual_text_content": "Take a Tour",
+      "guideline_references": [
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#h1:nth-of-type(12)",
+      "component_type": "h1",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "h1:nth-of-type(12)",
+      "actual_text_content": "My Applications",
+      "guideline_references": [
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#input:nth-of-type(13)",
+      "component_type": "input",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "input:nth-of-type(13)",
+      "actual_text_content": "Search",
+      "guideline_references": [
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications##tour-notifications",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "#tour-notifications",
+      "actual_text_content": "12",
+      "guideline_references": [
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(15)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(15)",
+      "actual_text_content": "AD",
+      "guideline_references": [
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 7,
+          "section": "Button Labels",
+          "page_reference": 4,
+          "relevant_content": "Button Labels: Common buttons include: Login, Submit, Cancel, Save, Next, Previous, Download, Print..."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(16)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(16)",
+      "actual_text_content": "All0",
+      "guideline_references": [
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(17)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(17)",
+      "actual_text_content": "Patient Needs Waiver (PNW) Request",
+      "guideline_references": [
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(18)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(18)",
+      "actual_text_content": "Program Flexibility (PF) Request",
+      "guideline_references": [
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(19)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(19)",
+      "actual_text_content": "Workforce Shortage Waiver (WSW) Request",
+      "guideline_references": [
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(20)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(20)",
+      "actual_text_content": "All Applications\n0",
+      "guideline_references": [
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(21)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(21)",
+      "actual_text_content": "Draft 0",
+      "guideline_references": [
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(22)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(22)",
+      "actual_text_content": "Submitted 0",
+      "guideline_references": [
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(23)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(23)",
+      "actual_text_content": "Reopen 0",
+      "guideline_references": [
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(24)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(24)",
+      "actual_text_content": "In Review 0",
+      "guideline_references": [
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 7,
+          "section": "Button Labels",
+          "page_reference": 4,
+          "relevant_content": "Button Labels: Common buttons include: Login, Submit, Cancel, Save, Next, Previous, Download, Print..."
+        },
+        {
+          "chunk_id": 8,
+          "section": "Navigation",
+          "page_reference": 5,
+          "relevant_content": "Navigation: Main navigation includes: Home, Applications, Dashboard, Settings, Logout..."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(25)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(25)",
+      "actual_text_content": "Rejected 0",
+      "guideline_references": [
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(26)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(26)",
+      "actual_text_content": "Approved 0",
+      "guideline_references": [
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(27)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(27)",
+      "actual_text_content": "Evaluator Review 0",
+      "guideline_references": [
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(28)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(28)",
+      "actual_text_content": "Manager Review 0",
+      "guideline_references": [
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(29)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(29)",
+      "actual_text_content": "Revoked 0",
+      "guideline_references": [
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(30)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(30)",
+      "actual_text_content": "Expired 0",
+      "guideline_references": [
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 6,
+          "section": "Support & Help",
+          "page_reference": 4,
+          "relevant_content": "Support & Help: For technical support, contact help@waiverpo.com or call 1-800-WAIVER-1...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(31)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(31)",
+      "actual_text_content": "10",
+      "guideline_references": [
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(32)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(32)",
+      "actual_text_content": "",
+      "guideline_references": [
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(33)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(33)",
+      "actual_text_content": "",
+      "guideline_references": [
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(34)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(34)",
+      "actual_text_content": "",
+      "guideline_references": [
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#button:nth-of-type(35)",
+      "component_type": "button",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "button:nth-of-type(35)",
+      "actual_text_content": "",
+      "guideline_references": [
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#h3:nth-of-type(36)",
+      "component_type": "h3",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "h3:nth-of-type(36)",
+      "actual_text_content": "Applications by Type",
+      "guideline_references": [
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    },
+    {
+      "component_id": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications#h3:nth-of-type(37)",
+      "component_type": "h3",
+      "page_url": "https://white-cliff-0bca3ed00.1.azurestaticapps.net/dashboard/my-applications",
+      "component_selector": "h3:nth-of-type(37)",
+      "actual_text_content": "Applications Overview",
+      "guideline_references": [
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        },
+        {
+          "chunk_id": 3,
+          "section": "Creating Applications",
+          "page_reference": 2,
+          "relevant_content": "Creating Applications: To create a new application, navigate to the applications section and click 'New Application'...."
+        },
+        {
+          "chunk_id": 2,
+          "section": "Dashboard",
+          "page_reference": 2,
+          "relevant_content": "Dashboard: The main dashboard displays your applications, pending approvals, and system notifications...."
+        }
+      ],
+      "is_compliant": true,
+      "discrepancy_reason": null,
+      "confidence_score": 0,
+      "retrieved_at": "2026-06-27T12:29:58.830Z"
+    }
+  ],
+  "statistics": {
+    "total_components": 45,
+    "checked": 44,
+    "compliant": 44,
+    "flagged": 0,
+    "no_guideline_found": 1
+  },
+  "flagged_items": []
+}
